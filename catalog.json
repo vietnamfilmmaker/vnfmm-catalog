@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 7,
-  "generated_at": 1796638550,
+  "catalog_seq": 8,
+  "generated_at": 1796639131,
   "items": [
     {
       "item_id": "atlas-particles",
@@ -176,16 +176,16 @@
           "platform": "windows",
           "container": "installer",
           "kind": "",
-          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/reelsmart-motion-blur-v7.0/reelsmart-motion-blur-7.0-2-windows.exe",
-          "wire_size": 112184425,
-          "wire_sha256": "3c7777c46afc4125a345de35c3781187b17271ac1be6fe068abc0887452de2b7",
+          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/reelsmart-motion-blur-v7.0/reelsmart-motion-blur-7.0-3-windows.exe",
+          "wire_size": 112184542,
+          "wire_sha256": "f400d844f010a5f718c84f95d64cc0d68531bbe4f56724f87d5b525e0f76fa18",
           "encrypted": false,
-          "payload_tree_sha256": "3c7777c46afc4125a345de35c3781187b17271ac1be6fe068abc0887452de2b7",
+          "payload_tree_sha256": "f400d844f010a5f718c84f95d64cc0d68531bbe4f56724f87d5b525e0f76fa18",
           "installer": {
             "installer_type": "installbuilder",
-            "password_param": "encryptionpassword",
+            "password_param": "password",
             "installer_password": "films.vn",
-            "entry": "reelsmart-motion-blur-7.0-2-windows.exe",
+            "entry": "reelsmart-motion-blur-7.0-3-windows.exe",
             "probe_paths": [
               "{mediacore}/RSMB7AE"
             ]
@@ -195,7 +195,7 @@
       "cover_url": "https://raw.githubusercontent.com/vietnamfilmmaker/vnfmm-catalog/main/images/reelsmart-motion-blur/cover.jpg?v=6de60639",
       "cover_sha256": "6de60639fdcd572cd5c7cc32033764f75a27ddeb021cfa930b6cc7b8d72d11d0",
       "author": "revisionfx",
-      "updated_at": 1796638550
+      "updated_at": 1796639131
     }
   ]
 }

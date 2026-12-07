@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 4,
-  "generated_at": 1796632658,
+  "catalog_seq": 5,
+  "generated_at": 1796633020,
   "items": [
     {
       "item_id": "atlas-particles",
@@ -123,6 +123,43 @@
           ]
         }
       ]
+    },
+    {
+      "item_id": "foldspace",
+      "name": "Foldspace",
+      "version": "2.0.0",
+      "summary": "Plugin tăng tốc bằng GPU cho phép bạn tạo, chỉnh sửa và tạo hiệu ứng chuyển động cho các bề mặt cong 3D ngay trong Adobe After Effects.",
+      "category": "Plugins (AEX)",
+      "host_apps": [
+        "After Effects"
+      ],
+      "assets": [
+        {
+          "platform": "windows",
+          "container": "raw",
+          "kind": "adobe_plugin_aex",
+          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/foldspace-v2.0.0/foldspace-2.0.0-1-windows.vpkg",
+          "wire_size": 17015808,
+          "wire_sha256": "0290583c520feca323e2e42aad5573f24ee77160f30de201a7394e13328b7217",
+          "encrypted": false,
+          "payload_tree_sha256": "0290583c520feca323e2e42aad5573f24ee77160f30de201a7394e13328b7217",
+          "raw_name": "Foldspace.aex"
+        },
+        {
+          "platform": "macos",
+          "container": "zip",
+          "kind": "adobe_plugin_aex",
+          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/foldspace-v2.0.0/foldspace-2.0.0-2-macos.vpkg",
+          "wire_size": 17147984,
+          "wire_sha256": "fe456328ba2b9ce6dc3950341887d5c955e1c28db7588ab2e2369822d6b66e4b",
+          "encrypted": false,
+          "payload_tree_sha256": "bf695becd3f037bbba3d50f476a9d177060cf9783cd3c3e065c5d7969495fff6"
+        }
+      ],
+      "cover_url": "https://raw.githubusercontent.com/vietnamfilmmaker/vnfmm-catalog/main/images/foldspace/cover.jpg?v=d10d1d82",
+      "cover_sha256": "d10d1d82d12ad27a01c388bbe9b86eb95172550baa5197bd1baaf8492b931b26",
+      "author": "Denis Mozgovoy",
+      "updated_at": 1796633020
     }
   ]
 }

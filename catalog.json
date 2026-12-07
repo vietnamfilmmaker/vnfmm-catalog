@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 10,
-  "generated_at": 1796641773,
+  "catalog_seq": 11,
+  "generated_at": 1796642197,
   "items": [
     {
       "item_id": "atlas-particles",
@@ -196,7 +196,7 @@
       "cover_url": "https://raw.githubusercontent.com/vietnamfilmmaker/vnfmm-catalog/main/images/reelsmart-motion-blur/cover.jpg?v=6de60639",
       "cover_sha256": "6de60639fdcd572cd5c7cc32033764f75a27ddeb021cfa930b6cc7b8d72d11d0",
       "author": "revisionfx",
-      "updated_at": 1796641773
+      "updated_at": 1796642197
     }
   ]
 }

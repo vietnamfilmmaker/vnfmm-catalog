@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 20,
-  "generated_at": 1796743505,
+  "catalog_seq": 21,
+  "generated_at": 1796746256,
   "items": [
     {
       "item_id": "beatedit-for-after-effects-mamoworld-aescripts",
@@ -58,6 +58,33 @@
       "cover_sha256": "2bb497bd04363e4550a8b0622f955e389b0c0a7fc97810588351691e9feff63a",
       "author": "mamoworld",
       "updated_at": 1796743505
+    },
+    {
+      "item_id": "beatedit-for-davinci-resolve-mamoworld-aescripts",
+      "name": "BeatEdit for DaVinci Resolve",
+      "version": "1.2.007",
+      "summary": "Dựng phim theo nhịp nhạc như một chuyên gia. Tạo các đoạn chỉnh sửa liền mạch để kéo dài, rút ngắn hoặc thay đổi thứ tự các đoạn trong bản nhạc.",
+      "category": "Fusion Scripts (LUA)",
+      "host_apps": [
+        "DaVinci Resolve"
+      ],
+      "assets": [
+        {
+          "platform": "any",
+          "container": "zip",
+          "kind": "davinci_lua",
+          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/beatedit-for-davinci-resolve-mamoworld-aescripts-v1.2.007/beatedit-for-davinci-resolve-mamoworld-aescripts-1.2.007-1-any.vpkg",
+          "wire_size": 85479720,
+          "wire_sha256": "158fb08209ebaa2850e7e2794fba6890f9b47f703f49098fdff372bcac9c2560",
+          "encrypted": true,
+          "key_id": 1,
+          "payload_tree_sha256": "d344693e5a37470cb40df6d552df46abb629b2291254edfe8181f11c3abf97b8"
+        }
+      ],
+      "cover_url": "https://raw.githubusercontent.com/vietnamfilmmaker/vnfmm-catalog/main/images/beatedit-for-davinci-resolve-mamoworld-aescripts/cover.png?v=4b39f3a5",
+      "cover_sha256": "4b39f3a5b97f8893dd91d011820eb3221befae0000ae1b25105a25f3a76041a1",
+      "author": "mamoworld",
+      "updated_at": 1796746256
     }
   ]
 }

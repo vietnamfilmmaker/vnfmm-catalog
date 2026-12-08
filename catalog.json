@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 16,
-  "generated_at": 1796712895,
+  "catalog_seq": 17,
+  "generated_at": 1796740788,
   "items": [
     {
       "item_id": "foldspace",
@@ -39,43 +39,6 @@
       "cover_sha256": "d10d1d82d12ad27a01c388bbe9b86eb95172550baa5197bd1baaf8492b931b26",
       "author": "Denis Mozgovoy",
       "updated_at": 1796633020
-    },
-    {
-      "item_id": "reelsmart-motion-blur",
-      "name": "ReelSmart Motion Blur",
-      "version": "7.0",
-      "summary": "ReelSmart Motion Blur (RSMB) là plugin tự động tính toán toán học và theo dõi từng pixel (optical flow tracking) từ khung hình này sang khung hình khác để áp dụng hiệu ứng làm mờ chuyển động mượt mà. RSMB giải quyết triệt để các vấn đề như video bị giật lag khi quay ở tốc độ màn hình (shutter speed) quá cao, hoặc các cảnh quay 3D/Motion Graphics thiếu độ mờ chuyển động tự nhiên.",
-      "category": "Plugins (AEX)",
-      "host_apps": [
-        "After Effects",
-        "Premiere Pro",
-        "DaVinci Resolve"
-      ],
-      "assets": [
-        {
-          "platform": "windows",
-          "container": "installer",
-          "kind": "",
-          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/reelsmart-motion-blur-v7.0/reelsmart-motion-blur-7.0-8-windows.vpkg",
-          "wire_size": 112162635,
-          "wire_sha256": "946d7da2dbca79423320084df09e2b4b1b76c94cad507849b92f937519622a7f",
-          "encrypted": true,
-          "key_id": 1,
-          "payload_tree_sha256": "7645372de608de66f8d5ca9113fef1f8b3785f36eccc84f71e0642aa551c9929",
-          "installer": {
-            "installer_type": "installbuilder",
-            "entry": "reelsmart-motion-blur-7.0-8-windows.exe",
-            "probe_paths": [
-              "{mediacore}/RSMB7AE",
-              "{ofx}/RSMB7OFX"
-            ]
-          }
-        }
-      ],
-      "cover_url": "https://raw.githubusercontent.com/vietnamfilmmaker/vnfmm-catalog/main/images/reelsmart-motion-blur/cover.jpg?v=6de60639",
-      "cover_sha256": "6de60639fdcd572cd5c7cc32033764f75a27ddeb021cfa930b6cc7b8d72d11d0",
-      "author": "revisionfx",
-      "updated_at": 1796656344
     }
   ]
 }

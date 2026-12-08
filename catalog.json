@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 17,
-  "generated_at": 1796740788,
+  "catalog_seq": 18,
+  "generated_at": 1796742682,
   "items": [
     {
       "item_id": "foldspace",
@@ -39,6 +39,34 @@
       "cover_sha256": "d10d1d82d12ad27a01c388bbe9b86eb95172550baa5197bd1baaf8492b931b26",
       "author": "Denis Mozgovoy",
       "updated_at": 1796633020
+    },
+    {
+      "item_id": "beatedit-for-after-effects-mamoworld-aescripts",
+      "name": "BeatEdit for After Effects",
+      "version": "2.2.005",
+      "summary": "Tự động phát hiện nhịp trong bản nhạc, tạo hiệu ứng Wiggle theo nhịp, thêm Marker, lặp lại Keyframe, tạo độ lệch thời gian giữa các Layer và nhiều tính năng khác!",
+      "category": "Extensions (CEP)",
+      "host_apps": [
+        "After Effects"
+      ],
+      "assets": [
+        {
+          "platform": "any",
+          "container": "raw",
+          "kind": "adobe_cep_zxp",
+          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/beatedit-for-after-effects-mamoworld-aescripts-v2.2.005/beatedit-for-after-effects-mamoworld-aescripts-2.2.005-1-any.vpkg",
+          "wire_size": 11255087,
+          "wire_sha256": "b5864e917b22133c470f41b81a838b1638cb4c9b0027f7064f3571aaf894a2f2",
+          "encrypted": true,
+          "key_id": 1,
+          "payload_tree_sha256": "2121402f17164e90f12951f79b99e59e4d692497a9b03e75922a0025e106a3e1",
+          "raw_name": "beatedit_Ae_2_2_005.zxp"
+        }
+      ],
+      "cover_url": "https://raw.githubusercontent.com/vietnamfilmmaker/vnfmm-catalog/main/images/beatedit-for-after-effects-mamoworld-aescripts/cover.jpg?v=31931c1e",
+      "cover_sha256": "31931c1ebdaacc2fdc376f6f2d79420a9815ec19d2815ddf2a43df4334d04be1",
+      "author": "mamoworld",
+      "updated_at": 1796742682
     }
   ]
 }

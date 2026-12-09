@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 25,
-  "generated_at": 1796816840,
+  "catalog_seq": 26,
+  "generated_at": 1796828034,
   "items": [
     {
       "item_id": "beatedit-for-after-effects-mamoworld-aescripts",
@@ -136,7 +136,8 @@
       "cover_url": "https://raw.githubusercontent.com/vietnamfilmmaker/vnfmm-catalog/main/images/excalibur-knightsoftheeditingtable/cover.jpg?v=7499ee25",
       "cover_sha256": "7499ee253a2099b70879ba1761f5ff381dc560d9de57891a2ce70c15d3557f4a",
       "author": "knightsoftheeditingtable",
-      "updated_at": 1796802668
+      "featured": true,
+      "updated_at": 1796828034
     },
     {
       "item_id": "deep-glow-2-aescripts",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 27,
-  "generated_at": 1796828102,
+  "catalog_seq": 28,
+  "generated_at": 1796832305,
   "items": [
     {
       "item_id": "beatedit-for-after-effects-mamoworld-aescripts",
@@ -110,7 +110,8 @@
             "installer_type": "installbuilder",
             "entry": "excalibur-knightsoftheeditingtable-1.4.0-2-windows.exe",
             "probe_paths": [
-              "{appdata}/Adobe/CEP/extensions/knights_of_the_editing_table.excalibur"
+              "{appdata}/Adobe/CEP/extensions/knights_of_the_editing_table.excalibur",
+              "{appdata}/Adobe/CEP/extensions/knights_of_the_editing_table.spellbook"
             ]
           }
         },
@@ -137,7 +138,8 @@
       "cover_sha256": "7499ee253a2099b70879ba1761f5ff381dc560d9de57891a2ce70c15d3557f4a",
       "author": "knightsoftheeditingtable",
       "featured": true,
-      "updated_at": 1796828102
+      "source_url": "https://knightsoftheeditingtable.com/excalibur",
+      "updated_at": 1796832305
     },
     {
       "item_id": "deep-glow-2-aescripts",

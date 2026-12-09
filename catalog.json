@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 28,
-  "generated_at": 1796832305,
+  "catalog_seq": 29,
+  "generated_at": 1796833443,
   "items": [
     {
       "item_id": "beatedit-for-after-effects-mamoworld-aescripts",
@@ -139,7 +139,8 @@
       "author": "knightsoftheeditingtable",
       "featured": true,
       "source_url": "https://knightsoftheeditingtable.com/excalibur",
-      "updated_at": 1796832305
+      "guide_url": "https://manuscript.knightsoftheeditingtable.com/extensions/excalibur",
+      "updated_at": 1796833443
     },
     {
       "item_id": "deep-glow-2-aescripts",

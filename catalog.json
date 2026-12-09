@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 22,
-  "generated_at": 1796798320,
+  "catalog_seq": 23,
+  "generated_at": 1796798732,
   "items": [
     {
       "item_id": "beatedit-for-after-effects-mamoworld-aescripts",
@@ -100,15 +100,15 @@
           "platform": "windows",
           "container": "installer",
           "kind": "",
-          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/excalibur-knightsoftheeditingtable-v1.4.0/excalibur-knightsoftheeditingtable-1.4.0-1-windows.vpkg",
-          "wire_size": 11294884,
-          "wire_sha256": "dfc0d91dfb2831021f0069379e68e3b9486434c9caf64b9671a118bb14eff38d",
+          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/excalibur-knightsoftheeditingtable-v1.4.0/excalibur-knightsoftheeditingtable-1.4.0-2-windows.vpkg",
+          "wire_size": 11272043,
+          "wire_sha256": "b382c2c5b5c919edd503406e199694603c1ea258632b09e9ea7c11b6a03e86a7",
           "encrypted": true,
           "key_id": 1,
-          "payload_tree_sha256": "be09ffa464e81ac0f96aab571c61d3cd125a6c3dfc2ba8d7293b1e343bd54d18",
+          "payload_tree_sha256": "8bcb4111b4ff87c6868a3a9a66831cfa042500e0f8fb8ec10cee6882d4164656",
           "installer": {
             "installer_type": "installbuilder",
-            "entry": "excalibur-knightsoftheeditingtable-1.4.0-1-windows.exe",
+            "entry": "excalibur-knightsoftheeditingtable-1.4.0-2-windows.exe",
             "probe_paths": [
               "{appdata}/Adobe/CEP/extensions/knights_of_the_editing_table.excalibur"
             ]
@@ -118,7 +118,7 @@
       "cover_url": "https://raw.githubusercontent.com/vietnamfilmmaker/vnfmm-catalog/main/images/excalibur-knightsoftheeditingtable/cover.jpg?v=7499ee25",
       "cover_sha256": "7499ee253a2099b70879ba1761f5ff381dc560d9de57891a2ce70c15d3557f4a",
       "author": "knightsoftheeditingtable",
-      "updated_at": 1796798320
+      "updated_at": 1796798732
     }
   ]
 }

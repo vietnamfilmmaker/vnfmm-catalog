@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 26,
-  "generated_at": 1796828034,
+  "catalog_seq": 27,
+  "generated_at": 1796828102,
   "items": [
     {
       "item_id": "beatedit-for-after-effects-mamoworld-aescripts",
@@ -137,7 +137,7 @@
       "cover_sha256": "7499ee253a2099b70879ba1761f5ff381dc560d9de57891a2ce70c15d3557f4a",
       "author": "knightsoftheeditingtable",
       "featured": true,
-      "updated_at": 1796828034
+      "updated_at": 1796828102
     },
     {
       "item_id": "deep-glow-2-aescripts",

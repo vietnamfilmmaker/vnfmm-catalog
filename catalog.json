@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 32,
-  "generated_at": 1796922601,
+  "catalog_seq": 33,
+  "generated_at": 1796923926,
   "items": [
     {
       "item_id": "beatedit-for-after-effects-mamoworld-aescripts",
@@ -164,7 +164,8 @@
       "cover_url": "https://raw.githubusercontent.com/vietnamfilmmaker/vnfmm-catalog/main/images/deep-glow-2-aescripts/cover.jpg?v=60ab04c7",
       "cover_sha256": "60ab04c713adedf3d69d13130ff5a6d29d74932c6e8ba1deec16915917aa99c6",
       "author": "Plugin Everything, Rowbyte",
-      "updated_at": 1796816840
+      "source_url": "https://aescripts.com/deep-glow/",
+      "updated_at": 1796923926
     }
   ]
 }

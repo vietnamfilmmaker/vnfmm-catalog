@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 37,
-  "generated_at": 1796983788,
+  "catalog_seq": 38,
+  "generated_at": 1796984322,
   "items": [
     {
       "item_id": "excalibur-knightsoftheeditingtable",
@@ -87,6 +87,35 @@
       "author": "mamoworld",
       "source_url": "https://aescripts.com/beatedit-for-after-effects/",
       "updated_at": 1796983788
+    },
+    {
+      "item_id": "beatedit-2-for-premiere-pro-mamoworld-aescripts",
+      "name": "BeatEdit 2 for Premiere Pro",
+      "version": "2.2.006",
+      "summary": "Dựng video khớp với nhịp nhạc! Tự động tạo Marker theo nhịp để hỗ trợ dựng phim thủ công hoặc tự động cắt ghép cảnh đồng bộ với âm nhạc.",
+      "category": "Extensions (CEP)",
+      "host_apps": [
+        "Premiere Pro"
+      ],
+      "assets": [
+        {
+          "platform": "any",
+          "container": "raw",
+          "kind": "adobe_cep_zxp",
+          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/beatedit-2-for-premiere-pro-mamoworld-aescripts-v2.2.006/beatedit-2-for-premiere-pro-mamoworld-aescripts-2.2.006-1-any.vpkg",
+          "wire_size": 10957811,
+          "wire_sha256": "2cd0fa149a7fb6e0e4f153b0da33a22ee9f24850fb38b89b1b6ae98010611777",
+          "encrypted": true,
+          "key_id": 1,
+          "payload_tree_sha256": "20985869b2ebb6d44e417a79f9eeba62029b7855073dd72c6385d7e7e0f780cd",
+          "raw_name": "beatedit_Pr_2_2_006.zxp"
+        }
+      ],
+      "cover_url": "https://raw.githubusercontent.com/vietnamfilmmaker/vnfmm-catalog/main/images/beatedit-2-for-premiere-pro-mamoworld-aescripts/cover.jpg?v=2bb497bd",
+      "cover_sha256": "2bb497bd04363e4550a8b0622f955e389b0c0a7fc97810588351691e9feff63a",
+      "author": "mamoworld",
+      "source_url": "https://aescripts.com/beatedit-for-premiere-pro/",
+      "updated_at": 1796984322
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 38,
-  "generated_at": 1796984322,
+  "catalog_seq": 39,
+  "generated_at": 1796986672,
   "items": [
     {
       "item_id": "excalibur-knightsoftheeditingtable",
@@ -116,6 +116,34 @@
       "author": "mamoworld",
       "source_url": "https://aescripts.com/beatedit-for-premiere-pro/",
       "updated_at": 1796984322
+    },
+    {
+      "item_id": "beatedit-for-davinci-resolve-mamoworld-aescripts",
+      "name": "BeatEdit for DaVinci Resolve",
+      "version": "1.2.007",
+      "summary": "Dựng nhạc theo nhịp chuyên nghiệp! Tạo các đoạn chuyển nối liền mạch để kéo dài, rút ngắn hoặc sắp xếp lại bản nhạc.",
+      "category": "Fusion Scripts (LUA)",
+      "host_apps": [
+        "DaVinci Resolve"
+      ],
+      "assets": [
+        {
+          "platform": "windows",
+          "container": "zip",
+          "kind": "davinci_lua",
+          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/beatedit-for-davinci-resolve-mamoworld-aescripts-v1.2.007/beatedit-for-davinci-resolve-mamoworld-aescripts-1.2.007-1-windows.vpkg",
+          "wire_size": 85479720,
+          "wire_sha256": "be367f1ca2720950f8929a3d3485adf49fc87fba77d4458bb2d880134646158b",
+          "encrypted": true,
+          "key_id": 1,
+          "payload_tree_sha256": "d344693e5a37470cb40df6d552df46abb629b2291254edfe8181f11c3abf97b8"
+        }
+      ],
+      "cover_url": "https://raw.githubusercontent.com/vietnamfilmmaker/vnfmm-catalog/main/images/beatedit-for-davinci-resolve-mamoworld-aescripts/cover.png?v=4b39f3a5",
+      "cover_sha256": "4b39f3a5b97f8893dd91d011820eb3221befae0000ae1b25105a25f3a76041a1",
+      "author": "mamoworld",
+      "source_url": "https://aescripts.com/beatedit-for-davinci-resolve/",
+      "updated_at": 1796986672
     }
   ]
 }

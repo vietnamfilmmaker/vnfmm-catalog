@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 42,
-  "generated_at": 1797088191,
+  "catalog_seq": 43,
+  "generated_at": 1797088828,
   "items": [
     {
       "item_id": "excalibur-knightsoftheeditingtable",
@@ -36,15 +36,15 @@
           "platform": "macos",
           "container": "installer",
           "kind": "",
-          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/excalibur-knightsoftheeditingtable-v1.4.0/excalibur-knightsoftheeditingtable-1.4.0-4-macos.vpkg",
-          "wire_size": 11282268,
-          "wire_sha256": "1f0402fe5bd0bc2efe5d675d763d3aa1811179f5fb91328352ebcd00cc3aa0d9",
+          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/excalibur-knightsoftheeditingtable-v1.4.0/excalibur-knightsoftheeditingtable-1.4.0-5-macos.vpkg",
+          "wire_size": 11240441,
+          "wire_sha256": "6773c5b284bbdc5d55ac61211371dcb0e7084f9edebc76b892466ce1939af276",
           "encrypted": true,
           "key_id": 1,
-          "payload_tree_sha256": "28e9b0ba7649f289f084ac8126d7ae842489a95f5619a58f8868762736562d70",
+          "payload_tree_sha256": "4411de8097bffb9c18128961aaa182d23b1caabe99f4471cf5e57d61c779c7dd",
           "installer": {
             "installer_type": "installbuilder",
-            "entry": "excalibur-knightsoftheeditingtable-1.4.0-4-macos.zip",
+            "entry": "excalibur-knightsoftheeditingtable-1.4.0-5-macos.zip",
             "probe_paths": [
               "{library_app_support}/Adobe/CEP/extensions/knights_of_the_editing_table.excalibur",
               "{library_app_support}/Adobe/CEP/extensions/knights_of_the_editing_table.spellbook"
@@ -57,7 +57,7 @@
       "author": "knightsoftheeditingtable",
       "source_url": "https://knightsoftheeditingtable.com/excalibur",
       "guide_url": "https://manuscript.knightsoftheeditingtable.com/extensions/excalibur",
-      "updated_at": 1797088191
+      "updated_at": 1797088828
     },
     {
       "item_id": "beatedit-for-after-effects-mamoworld-aescripts",

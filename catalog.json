@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 40,
-  "generated_at": 1797087195,
+  "catalog_seq": 41,
+  "generated_at": 1797087754,
   "items": [
     {
       "item_id": "excalibur-knightsoftheeditingtable",
@@ -131,19 +131,19 @@
           "platform": "any",
           "container": "zip",
           "kind": "davinci_lua",
-          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/beatedit-for-davinci-resolve-mamoworld-aescripts-v1.2.007/beatedit-for-davinci-resolve-mamoworld-aescripts-1.2.007-2-any.vpkg",
-          "wire_size": 85479720,
-          "wire_sha256": "c78b6e22b39f4c08722b04458aa09f234e2d5463f5e1a2be37d7e3eb8a64253a",
+          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/beatedit-for-davinci-resolve-mamoworld-aescripts-v1.2.007/beatedit-for-davinci-resolve-mamoworld-aescripts-1.2.007-3-any.vpkg",
+          "wire_size": 85479722,
+          "wire_sha256": "6b5f9fcfbfa0df02640243503bf0ef8ae6d46ec3a3630d18526fa95099f47449",
           "encrypted": true,
           "key_id": 1,
-          "payload_tree_sha256": "d344693e5a37470cb40df6d552df46abb629b2291254edfe8181f11c3abf97b8"
+          "payload_tree_sha256": "4e703b1bd703f67eca114312a24356abc3762441d403a4a98a034c87df196272"
         }
       ],
       "cover_url": "https://raw.githubusercontent.com/vietnamfilmmaker/vnfmm-catalog/main/images/beatedit-for-davinci-resolve-mamoworld-aescripts/cover.png?v=4b39f3a5",
       "cover_sha256": "4b39f3a5b97f8893dd91d011820eb3221befae0000ae1b25105a25f3a76041a1",
       "author": "mamoworld",
       "source_url": "https://aescripts.com/beatedit-for-davinci-resolve/",
-      "updated_at": 1797087195
+      "updated_at": 1797087754
     }
   ]
 }

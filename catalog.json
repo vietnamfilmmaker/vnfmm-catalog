@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 43,
-  "generated_at": 1797088828,
+  "catalog_seq": 44,
+  "generated_at": 1797091579,
   "items": [
     {
       "item_id": "excalibur-knightsoftheeditingtable",
@@ -36,15 +36,15 @@
           "platform": "macos",
           "container": "installer",
           "kind": "",
-          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/excalibur-knightsoftheeditingtable-v1.4.0/excalibur-knightsoftheeditingtable-1.4.0-5-macos.vpkg",
+          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/excalibur-knightsoftheeditingtable-v1.4.0/excalibur-knightsoftheeditingtable-1.4.0-6-macos.vpkg",
           "wire_size": 11240441,
-          "wire_sha256": "6773c5b284bbdc5d55ac61211371dcb0e7084f9edebc76b892466ce1939af276",
+          "wire_sha256": "c1ae8634230ec01e08c60a1e8e16643da3ba40bd204b17dd220164261a169860",
           "encrypted": true,
           "key_id": 1,
           "payload_tree_sha256": "4411de8097bffb9c18128961aaa182d23b1caabe99f4471cf5e57d61c779c7dd",
           "installer": {
             "installer_type": "installbuilder",
-            "entry": "excalibur-knightsoftheeditingtable-1.4.0-5-macos.zip",
+            "entry": "excalibur-knightsoftheeditingtable-1.4.0-6-macos.zip",
             "probe_paths": [
               "{library_app_support}/Adobe/CEP/extensions/knights_of_the_editing_table.excalibur",
               "{library_app_support}/Adobe/CEP/extensions/knights_of_the_editing_table.spellbook"
@@ -57,7 +57,7 @@
       "author": "knightsoftheeditingtable",
       "source_url": "https://knightsoftheeditingtable.com/excalibur",
       "guide_url": "https://manuscript.knightsoftheeditingtable.com/extensions/excalibur",
-      "updated_at": 1797088828
+      "updated_at": 1797091579
     },
     {
       "item_id": "beatedit-for-after-effects-mamoworld-aescripts",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 45,
-  "generated_at": 1797099399,
+  "catalog_seq": 46,
+  "generated_at": 1797133958,
   "items": [
     {
       "item_id": "excalibur-knightsoftheeditingtable",
@@ -144,6 +144,59 @@
       "author": "mamoworld",
       "source_url": "https://aescripts.com/beatedit-for-davinci-resolve/",
       "updated_at": 1797087754
+    },
+    {
+      "item_id": "railcut-jakeinmotion",
+      "name": "Railcut",
+      "version": "1.1.2",
+      "summary": "Railcut là plugin dành cho After Effects, mang đến quy trình dựng video theo timeline nhiều track tương tự Premiere Pro. Plugin tích hợp đầy đủ các công cụ chỉnh sửa như Cut, Ripple Edit, Slip, Slide, Rate Stretch, hỗ trợ waveform âm thanh, thumbnail video, snapping và phím tắt tùy chỉnh. Giúp bạn cắt ghép, sắp xếp và chỉnh sửa footage trực tiếp trong After Effects mà không cần chuyển qua lại giữa Premiere Pro.",
+      "category": "Extensions (CEP)",
+      "host_apps": [
+        "After Effects"
+      ],
+      "assets": [
+        {
+          "platform": "macos",
+          "container": "installer",
+          "kind": "",
+          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/railcut-jakeinmotion-v1.1.2/railcut-jakeinmotion-1.1.2-1-macos.vpkg",
+          "wire_size": 50352117,
+          "wire_sha256": "5a3032c31ab271d192e8a52d25fc1f45b3183e4aeeb9a7a4051310dc6e039522",
+          "encrypted": true,
+          "key_id": 1,
+          "payload_tree_sha256": "5f3aa915104892a2f8aa6342edc74806986adc608ce89089a2f6c9a7870c29d4",
+          "installer": {
+            "installer_type": "installbuilder",
+            "entry": "railcut-jakeinmotion-1.1.2-1-macos.zip",
+            "probe_paths": [
+              "{library_app_support}/Adobe/CEP/extensions/Railcut"
+            ]
+          }
+        },
+        {
+          "platform": "windows",
+          "container": "installer",
+          "kind": "",
+          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/railcut-jakeinmotion-v1.1.2/railcut-jakeinmotion-1.1.2-2-windows.vpkg",
+          "wire_size": 49578658,
+          "wire_sha256": "c5e55595abfbf138d698cad99b8bd9d304f9154218a955586839dec3f8dc97c9",
+          "encrypted": true,
+          "key_id": 1,
+          "payload_tree_sha256": "c6071feaaa886d8b686250853b8060267ce7c5608067164bd85247985fbbf3a2",
+          "installer": {
+            "installer_type": "installbuilder",
+            "entry": "railcut-jakeinmotion-1.1.2-2-windows.exe",
+            "probe_paths": [
+              "{common_files_x86}/Adobe/CEP/extensions/Railcut"
+            ]
+          }
+        }
+      ],
+      "cover_url": "https://raw.githubusercontent.com/vietnamfilmmaker/vnfmm-catalog/main/images/railcut-jakeinmotion/cover.jpg?v=b3594528",
+      "cover_sha256": "b3594528d91a6864dfe58ac11e669032368a9e3a487e43c5f2e531bea637a44c",
+      "author": "jakeinmotion",
+      "source_url": "https://www.jakeinmotion.com/railcut/",
+      "updated_at": 1797133958
     }
   ]
 }

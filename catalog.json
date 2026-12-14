@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 48,
-  "generated_at": 1797243758,
+  "catalog_seq": 49,
+  "generated_at": 1797250049,
   "items": [
     {
       "item_id": "excalibur-knightsoftheeditingtable",
@@ -227,6 +227,38 @@
       "source_url": "https://aescripts.com/cyclops/",
       "guide_url": "https://www.youtube.com/watch?v=BBzqGcNoOt4",
       "updated_at": 1797243758
+    },
+    {
+      "item_id": "streakmachine-awaken-productions-aescripts",
+      "name": "StreakMachine",
+      "version": "1.1.0",
+      "summary": "StreakMachine là plugin dành cho After Effects và Premiere Pro, giúp biến các vùng sáng trong footage thành những vệt sáng kéo dài đầy ấn tượng. Cung cấp khả năng tùy chỉnh hướng, độ dài, màu sắc, hiệu ứng nhiễu màu và kết cấu ánh sáng, phù hợp cho video âm nhạc, quảng cáo và Motion Graphics.",
+      "category": "Plugins (AEX)",
+      "host_apps": [
+        "After Effects",
+        "Premiere Pro"
+      ],
+      "assets": [
+        {
+          "platform": "windows",
+          "container": "raw",
+          "kind": "adobe_plugin_aex",
+          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/streakmachine-awaken-productions-aescripts-v1.1.0/streakmachine-awaken-productions-aescripts-1.1.0-1-windows.vpkg",
+          "wire_size": 824984,
+          "wire_sha256": "5132d0158619304e77968f4955abd501f791b1f871a5d9e072e78c3bef9a522f",
+          "encrypted": true,
+          "key_mode": "derived",
+          "key_salt": "d210329d50cf6701270666b014f15efec5a110ce2934fc92108fb7076247a95a",
+          "payload_tree_sha256": "1b000df10ee4dc71700dfdcb8bf7b55ad06e04909ecae5687f8b69704f1cf1fe",
+          "raw_name": "StreakMachine.aex"
+        }
+      ],
+      "cover_url": "https://raw.githubusercontent.com/vietnamfilmmaker/vnfmm-catalog/main/images/streakmachine-awaken-productions-aescripts/cover.jpg?v=147590da",
+      "cover_sha256": "147590dac6c0de9848df872bc01e6394f121d733ba6d3c9c25251325bf20a742",
+      "author": "Awaken Productions",
+      "source_url": "https://aescripts.com/streakmachine/",
+      "guide_url": "https://www.youtube.com/watch?v=7r8hWI7HvS0",
+      "updated_at": 1797250049
     }
   ]
 }

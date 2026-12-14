@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 47,
-  "generated_at": 1797243522,
+  "catalog_seq": 48,
+  "generated_at": 1797243758,
   "items": [
     {
       "item_id": "excalibur-knightsoftheeditingtable",
@@ -223,10 +223,10 @@
       ],
       "cover_url": "https://raw.githubusercontent.com/vietnamfilmmaker/vnfmm-catalog/main/images/cyclops-4-kyle-martinez-aescripts/cover.png?v=09f2a6ab",
       "cover_sha256": "09f2a6abe06dce905f2837414a6c69062c53f2256daa2a9bbbc9124b11cdd1a4",
-      "author": "Tags: Layers Render Animation Image Automation Rendering Data V",
+      "author": "Kyle Martinez",
       "source_url": "https://aescripts.com/cyclops/",
       "guide_url": "https://www.youtube.com/watch?v=BBzqGcNoOt4",
-      "updated_at": 1797243522
+      "updated_at": 1797243758
     }
   ]
 }

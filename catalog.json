@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_seq": 46,
-  "generated_at": 1797133958,
+  "catalog_seq": 47,
+  "generated_at": 1797243522,
   "items": [
     {
       "item_id": "excalibur-knightsoftheeditingtable",
@@ -197,6 +197,36 @@
       "author": "jakeinmotion",
       "source_url": "https://www.jakeinmotion.com/railcut/",
       "updated_at": 1797133958
+    },
+    {
+      "item_id": "cyclops-4-kyle-martinez-aescripts",
+      "name": "Cyclops 4",
+      "version": "4.0.2",
+      "summary": "Cyclops là công cụ tiêu chuẩn trong ngành để xuất video hậu trường (behind-the-scenes) cho các dự án animation trên After Effects. Dễ dàng và chính xác khoe trọn các layer null, đường chuyển động (motion path) và khung giới hạn layer (bounding box) lên mạng xã hội hoặc đưa vào case study dự án.\n\nCyclops cung cấp các thiết lập render tùy chỉnh linh hoạt cho mọi quy trình làm việc và tương thích với các phiên bản After Effects mới nhất trên Creative Cloud.",
+      "category": "Extensions (CEP)",
+      "host_apps": [
+        "After Effects"
+      ],
+      "assets": [
+        {
+          "platform": "any",
+          "container": "raw",
+          "kind": "adobe_cep_zxp",
+          "url": "https://github.com/vietnamfilmmaker/vnfmm-catalog/releases/download/cyclops-4-kyle-martinez-aescripts-v4.0.2/cyclops-4-kyle-martinez-aescripts-4.0.2-1-any.vpkg",
+          "wire_size": 8011415,
+          "wire_sha256": "da68350c4d526474768a801e2a640f26b9d42fb3c7da1221555c6c4d3ec30084",
+          "encrypted": true,
+          "key_id": 1,
+          "payload_tree_sha256": "8d245733ae0a574c5826ffb32ab076e9ede7fdf8e372df7d449ceed1c7bd0c8b",
+          "raw_name": "Cyclops.zxp"
+        }
+      ],
+      "cover_url": "https://raw.githubusercontent.com/vietnamfilmmaker/vnfmm-catalog/main/images/cyclops-4-kyle-martinez-aescripts/cover.png?v=09f2a6ab",
+      "cover_sha256": "09f2a6abe06dce905f2837414a6c69062c53f2256daa2a9bbbc9124b11cdd1a4",
+      "author": "Tags: Layers Render Animation Image Automation Rendering Data V",
+      "source_url": "https://aescripts.com/cyclops/",
+      "guide_url": "https://www.youtube.com/watch?v=BBzqGcNoOt4",
+      "updated_at": 1797243522
     }
   ]
 }
